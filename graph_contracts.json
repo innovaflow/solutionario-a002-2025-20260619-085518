@@ -1,0 +1,289 @@
+[
+  {
+    "id": "P1_G1",
+    "linked_to": "P1.a",
+    "title": "Circonferenza C2 e grafico di f_-1",
+    "mathematical_object": "x^2+y^2=4 e y=-|x|",
+    "viewport": {
+      "x_min": -2.4,
+      "x_max": 2.4,
+      "y_min": -2.4,
+      "y_max": 2.4
+    },
+    "aspect_mode": "equal_units",
+    "mobile_render": {
+      "preferred_width_px": 720,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "intersections": [
+      [
+        -1.4142135623730951,
+        -1.4142135623730951
+      ],
+      [
+        1.4142135623730951,
+        -1.4142135623730951
+      ]
+    ],
+    "asymptotes": [],
+    "tangents": [],
+    "areas_or_regions": [
+      "settore inferiore di angolo pi/2"
+    ],
+    "caption": "Il settore inferiore delimitato da C2 e y=-|x| ha area pi e contorno 4+pi.",
+    "hand_drawing_steps": [
+      "Disegna C2 con scala uguale.",
+      "Traccia le due bisettrici inferiori y=x e y=-x nel semipiano y<=0."
+    ]
+  },
+  {
+    "id": "P1_G2",
+    "linked_to": "P1.b",
+    "title": "Semicirconferenza superiore",
+    "mathematical_object": "g(x)=sqrt(4-x^2)",
+    "viewport": {
+      "x_min": -2.3,
+      "x_max": 2.3,
+      "y_min": -0.2,
+      "y_max": 2.3
+    },
+    "aspect_mode": "equal_units",
+    "mobile_render": {
+      "preferred_width_px": 720,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "intersections": [],
+    "asymptotes": [],
+    "tangents": [
+      "verticali agli estremi"
+    ],
+    "areas_or_regions": [],
+    "caption": "Il grafico e la parte di C2 nel semipiano y>=0.",
+    "hand_drawing_steps": [
+      "Disegna l'arco superiore della circonferenza di raggio 2."
+    ]
+  },
+  {
+    "id": "P1_G3",
+    "linked_to": "P1.c",
+    "title": "Quadrato AMOR massimo",
+    "mathematical_object": "rettangolo inscritto nel quarto di circonferenza",
+    "viewport": {
+      "x_min": -0.2,
+      "x_max": 2.3,
+      "y_min": -0.2,
+      "y_max": 2.3
+    },
+    "aspect_mode": "equal_units",
+    "mobile_render": {
+      "preferred_width_px": 720,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      [
+        0,
+        0
+      ],
+      [
+        1.4142135623730951,
+        0
+      ],
+      [
+        1.4142135623730951,
+        1.4142135623730951
+      ],
+      [
+        0,
+        1.4142135623730951
+      ]
+    ],
+    "intersections": [],
+    "asymptotes": [],
+    "tangents": [],
+    "areas_or_regions": [
+      "rettangolo massimo"
+    ],
+    "caption": "Il massimo si ottiene quando il rettangolo diventa un quadrato.",
+    "hand_drawing_steps": [
+      "Nel primo quadrante segna A=(sqrt(2),sqrt(2)).",
+      "Completa il rettangolo con le proiezioni sugli assi."
+    ]
+  },
+  {
+    "id": "P1_G4",
+    "linked_to": "P1.d",
+    "title": "Grafico della funzione integrale F",
+    "mathematical_object": "F(x)=int_-2^x sqrt(4-t^2) dt",
+    "viewport": {
+      "x_min": -2.2,
+      "x_max": 2.2,
+      "y_min": -0.3,
+      "y_max": 6.6
+    },
+    "aspect_mode": "free",
+    "mobile_render": {
+      "preferred_width_px": 720,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        3.141592653589793
+      ],
+      [
+        2,
+        6.283185307179586
+      ]
+    ],
+    "intersections": [],
+    "asymptotes": [],
+    "tangents": [
+      "y=2x+pi nel flesso"
+    ],
+    "areas_or_regions": [],
+    "caption": "F cresce da 0 a 2pi e cambia concavita in x=0.",
+    "hand_drawing_steps": [
+      "Segna i tre punti notevoli.",
+      "Disegna una curva crescente prima convessa e poi concava."
+    ]
+  },
+  {
+    "id": "P2_G1",
+    "linked_to": "P2.b",
+    "title": "Grafici gamma1 e gamma2",
+    "mathematical_object": "f=(x-x^2)e^(x-x^2), g=(1-x-x^2)e^(x-x^2)",
+    "viewport": {
+      "x_min": -2.2,
+      "x_max": 2.4,
+      "y_min": -1.5,
+      "y_max": 1.2
+    },
+    "aspect_mode": "free",
+    "mobile_render": {
+      "preferred_width_px": 720,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0.5,
+        0.32100635417193535
+      ]
+    ],
+    "intersections": [
+      [
+        0.5,
+        0.32100635417193535
+      ]
+    ],
+    "asymptotes": [
+      "y=0"
+    ],
+    "tangents": [],
+    "areas_or_regions": [
+      "R tra x=0 e x=1/2",
+      "R' tra x=1/2 e x=1"
+    ],
+    "caption": "I grafici si incontrano solo in x=1/2; le aree R e R' sono equivalenti.",
+    "hand_drawing_steps": [
+      "Traccia prima gamma1 simmetrica rispetto a x=1/2.",
+      "Aggiungi gamma2 con zeri -phi e 1/phi."
+    ]
+  },
+  {
+    "id": "Q3_G1",
+    "linked_to": "Q3",
+    "title": "Funzione a tratti del quesito 3",
+    "mathematical_object": "parabola su [-1,0] e tangente traslata su (0,2]",
+    "viewport": {
+      "x_min": -1.2,
+      "x_max": 2.1,
+      "y_min": -0.5,
+      "y_max": 4.2
+    },
+    "aspect_mode": "free",
+    "mobile_render": {
+      "preferred_width_px": 720,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      [
+        -1,
+        4
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "intersections": [
+      [
+        0,
+        0
+      ]
+    ],
+    "asymptotes": [],
+    "tangents": [
+      "derivate laterali diverse in x=0"
+    ],
+    "areas_or_regions": [],
+    "caption": "Il raccordo in x=0 e continuo ma non derivabile.",
+    "hand_drawing_steps": [
+      "Disegna la parabola decrescente da (-1,4) a (0,0).",
+      "Prosegui con il ramo crescente della tangente traslata."
+    ]
+  }
+]
